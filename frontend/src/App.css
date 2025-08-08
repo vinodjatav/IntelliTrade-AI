@@ -1,0 +1,358 @@
+/* IntelliTrade AI - Custom Styles */
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.App-header {
+  background: linear-gradient(135deg, #1a237e 0%, #3949ab 100%);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Animations */
+.MuiCard-root {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out !important;
+  border-radius: 12px !important;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Custom Button Styles */
+.MuiButton-root {
+  border-radius: 8px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+}
+
+.MuiButton-contained {
+  background: linear-gradient(45deg, #667eea 30%, #764ba2 90%) !important;
+  box-shadow: 0 3px 5px 2px rgba(102, 126, 234, 0.3) !important;
+}
+
+.MuiButton-contained:hover {
+  background: linear-gradient(45deg, #5a6fd8 30%, #6a4190 90%) !important;
+  box-shadow: 0 6px 10px 2px rgba(102, 126, 234, 0.4) !important;
+}
+
+/* Tab Styles */
+.MuiTabs-root {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%) !important;
+}
+
+.MuiTab-root {
+  font-weight: 600 !important;
+  text-transform: none !important;
+}
+
+.Mui-selected {
+  color: #1a237e !important;
+}
+
+.MuiTabs-indicator {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  height: 3px !important;
+  border-radius: 3px !important;
+}
+
+/* Alert Styles */
+.MuiAlert-root {
+  border-radius: 8px !important;
+  margin-bottom: 8px !important;
+}
+
+.MuiAlert-standardSuccess {
+  background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%) !important;
+  border-left: 4px solid #28a745 !important;
+}
+
+.MuiAlert-standardWarning {
+  background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%) !important;
+  border-left: 4px solid #ffc107 !important;
+}
+
+.MuiAlert-standardError {
+  background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%) !important;
+  border-left: 4px solid #dc3545 !important;
+}
+
+.MuiAlert-standardInfo {
+  background: linear-gradient(135deg, #d1ecf1 0%, #bee5eb 100%) !important;
+  border-left: 4px solid #17a2b8 !important;
+}
+
+/* Table Styles */
+.MuiTableContainer-root {
+  border-radius: 12px !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+}
+
+.MuiTableHead-root {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+.MuiTableHead-root .MuiTableCell-root {
+  color: white !important;
+  font-weight: 600 !important;
+  border-bottom: none !important;
+}
+
+.MuiTableBody-root .MuiTableRow-root:nth-of-type(even) {
+  background-color: rgba(0, 0, 0, 0.02) !important;
+}
+
+.MuiTableBody-root .MuiTableRow-root:hover {
+  background-color: rgba(102, 126, 234, 0.05) !important;
+  cursor: pointer;
+}
+
+/* Chip Styles */
+.MuiChip-colorSuccess {
+  background: linear-gradient(135deg, #d4edda 0%, #28a745 100%) !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+.MuiChip-colorError {
+  background: linear-gradient(135deg, #f8d7da 0%, #dc3545 100%) !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+.MuiChip-colorWarning {
+  background: linear-gradient(135deg, #fff3cd 0%, #ffc107 100%) !important;
+  color: #212529 !important;
+  font-weight: 600 !important;
+}
+
+.MuiChip-colorPrimary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+/* Progress Bar Styles */
+.MuiLinearProgress-root {
+  border-radius: 4px !important;
+  height: 8px !important;
+}
+
+.MuiLinearProgress-colorSuccess .MuiLinearProgress-bar {
+  background: linear-gradient(90deg, #28a745 0%, #20c997 100%) !important;
+}
+
+.MuiLinearProgress-colorWarning .MuiLinearProgress-bar {
+  background: linear-gradient(90deg, #ffc107 0%, #fd7e14 100%) !important;
+}
+
+.MuiLinearProgress-colorError .MuiLinearProgress-bar {
+  background: linear-gradient(90deg, #dc3545 0%, #e74c3c 100%) !important;
+}
+
+/* Container Styles */
+.MuiContainer-root {
+  background: transparent !important;
+}
+
+/* AppBar Enhancements */
+.MuiAppBar-root {
+  background: linear-gradient(135deg, #1a237e 0%, #3949ab 100%) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Footer Styles */
+footer {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%) !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Notification Badge */
+.MuiBadge-colorError .MuiBadge-badge {
+  background: linear-gradient(135deg, #dc3545 0%, #e74c3c 100%) !important;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Loading Animation */
+.MuiCircularProgress-root {
+  color: #667eea !important;
+}
+
+/* Custom Grid Spacing */
+.MuiGrid-container {
+  margin-top: 0 !important;
+}
+
+.MuiGrid-item {
+  padding-top: 12px !important;
+  padding-left: 12px !important;
+}
+
+/* Typography Enhancements */
+.MuiTypography-h4 {
+  font-weight: 700 !important;
+}
+
+.MuiTypography-h5 {
+  font-weight: 600 !important;
+}
+
+.MuiTypography-h6 {
+  font-weight: 600 !important;
+  color: #1a237e !important;
+}
+
+/* Input Field Styles */
+.MuiTextField-root {
+  margin-bottom: 16px !important;
+}
+
+.MuiOutlinedInput-root {
+  border-radius: 8px !important;
+}
+
+.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #667eea !important;
+}
+
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #667eea !important;
+  border-width: 2px !important;
+}
+
+/* Avatar Styles */
+.MuiAvatar-root {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .MuiContainer-root {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+
+  .MuiGrid-item {
+    padding-left: 8px !important;
+  }
+
+  .MuiCard-root {
+    margin-bottom: 16px;
+  }
+
+  .MuiTypography-h4 {
+    font-size: 1.5rem !important;
+  }
+
+  .MuiTypography-h5 {
+    font-size: 1.2rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .MuiTabs-root .MuiTab-root {
+    min-width: auto !important;
+    padding: 12px 8px !important;
+  }
+
+  .MuiTab-root .MuiSvgIcon-root {
+    font-size: 1.2rem !important;
+  }
+
+  .MuiButton-root {
+    font-size: 0.8rem !important;
+    padding: 8px 12px !important;
+  }
+}
+
+/* Dark Mode Support (Optional) */
+@media (prefers-color-scheme: dark) {
+  .MuiPaper-root {
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%) !important;
+    color: white !important;
+  }
+
+  .MuiTypography-root {
+    color: white !important;
+  }
+}
+
+/* Chart Container Styles */
+.chart-container {
+  position: relative;
+  height: 300px;
+  width: 100%;
+}
+
+/* Status Indicator Styles */
+.status-indicator {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.status-success {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  box-shadow: 0 0 8px rgba(40, 167, 69, 0.4);
+  animation: pulse-green 2s infinite;
+}
+
+.status-warning {
+  background: linear-gradient(135deg, #ffc107 0%, #fd7e14 100%);
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.4);
+}
+
+.status-error {
+  background: linear-gradient(135deg, #dc3545 0%, #e74c3c 100%);
+  box-shadow: 0 0 8px rgba(220, 53, 69, 0.4);
+  animation: pulse-red 2s infinite;
+}
+
+@keyframes pulse-green {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes pulse-red {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+/* Security Icon Animation */
+.security-icon {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+/* Performance Enhancement */
+* {
+  box-sizing: border-box;
+}
+
+.MuiCard-root,
+.MuiButton-root,
+.MuiChip-root {
+  will-change: transform;
+}
